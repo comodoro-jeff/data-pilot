@@ -251,20 +251,6 @@ streamlit run app.py
 
 A aplicação será disponibilizada localmente pelo Streamlit.
 
-## Capturas de Tela
-
-As imagens abaixo deverão apresentar as principais funcionalidades da aplicação.
-
-### Dashboard
-
-![Dashboard do Data Pilot](docs/images/dashboard.png)
-
-### Agente de Inteligência Artificial
-
-![Chat com o agente de IA](docs/images/chat.png)
-
-> As imagens devem ser adicionadas ao diretório `docs/images/`, mantendo os nomes utilizados neste README.
-
 ## Limitações
 
 O Data Pilot foi desenvolvido como uma solução experimental para demonstrar a integração entre análise de dados, visualização interativa e Inteligência Artificial Generativa.
@@ -275,21 +261,8 @@ Além disso, a disponibilidade e o desempenho dos modelos acessados pelo OpenRou
 
 Portanto, o projeto deve ser entendido como uma prova de conceito, não como uma plataforma de Business Intelligence pronta para utilização corporativa em produção.
 
-## Possíveis Melhorias
-
-Como possibilidades de evolução, destacam-se:
-
-- Ampliação das ferramentas disponíveis para o agente de IA.
-- Implementação de novos indicadores e visualizações.
-- Inclusão de filtros por período, cidade e canal de vendas.
-- Expansão das análises temporais.
-- Implementação de testes automatizados para as funções de métricas.
-- Evolução da arquitetura do agente para suportar consultas mais complexas.
-
 ## Contexto do Projeto
 
 O Data Pilot foi desenvolvido como parte de um desafio prático com foco na aplicação de conhecimentos de Análise de Dados, Business Intelligence, desenvolvimento de aplicações Python e Inteligência Artificial Generativa.
 
 O trabalho contempla desde a preparação da base de dados até a construção de uma interface interativa e a integração de um agente conversacional com capacidade de utilizar ferramentas externas para realizar cálculos.
-
-**Principais conceitos:** Preparação de Dados, Análise de Dados, Indicadores de Desempenho, Business Intelligence, Visualização de Dados, Streamlit, Engenharia de Prompt, Function Calling e Inteligência Artificial Generativa.
