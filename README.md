@@ -138,23 +138,14 @@ Também foi implementada uma funcionalidade para limpar a conversa e iniciar uma
 
 ## Tecnologias e Ferramentas
 
-### Linguagem de Programação
 - Python
-
-### Análise e Preparação de Dados
 - Pandas
 - NumPy
-
-### Visualização e Desenvolvimento da Interface
 - Streamlit
 - Plotly
-
-### Inteligência Artificial
 - OpenRouter API
 - OpenAI Python SDK
 - Function Calling
-
-### Configuração e Ambiente
 - Python-dotenv
 - Git
 - GitHub
