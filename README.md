@@ -8,7 +8,7 @@ A solução combina uma dashboard desenvolvida em Python com Streamlit e Plotly 
 
 ## Sobre o Projeto
 
-O Data Pilot consiste no desenvolvimento de uma aplicação de análise de vendas que integra visualização de dados e Inteligência Artificial Generativa em uma única interface.
+O Data Pilot consiste no desenvolvimento de uma aplicação de análise de vendas que integra visualização de dados e IA Generativa em uma única interface.
 
 O projeto parte de uma base estruturada de transações comerciais e contempla um fluxo de preparação, análise e disponibilização dos dados. A dashboard apresenta indicadores de desempenho e visualizações temporais, enquanto o agente de IA permite explorar as informações por meio de perguntas em linguagem natural.
 
