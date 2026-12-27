@@ -1,8 +1,6 @@
-# Data Pilot — Dashboard de Vendas com Inteligência Artificial
+# Data Pilot — Dashboard de Vendas com IA
 
-**Data Analytics • Business Intelligence • Data Visualization • IA Generativa • Python**
-
-Projeto desenvolvido como parte de um desafio prático de análise de dados e Inteligência Artificial, com o objetivo de transformar uma base de vendas em uma solução interativa de Business Intelligence, integrada a um agente de IA capaz de responder perguntas sobre os dados em linguagem natural.
+Projeto desenvolvido como parte de um desafio prático de análise de dados e IA, com o objetivo de transformar uma base de vendas em uma solução interativa de BI, integrada a um agente de IA capaz de responder perguntas sobre os dados em linguagem natural.
 
 A solução combina uma dashboard desenvolvida em Python com Streamlit e Plotly a um agente conversacional integrado à API do OpenRouter. Dessa forma, além de visualizar indicadores e tendências comerciais, o usuário pode realizar perguntas em português e receber respostas fundamentadas em métricas calculadas diretamente sobre a base de dados.
 
