@@ -157,17 +157,19 @@ O projeto foi organizado em módulos independentes, separando a interface, as m�
 ```text
 data-pilot/
 │
-├── app.py
-├── agent.py
-├── metrics.py
-|
-├── requirements.txt
-|
-├── sales.csv
-├── sales_clean.csv
-│
-├── .env.example
-├── .gitignore
+├── data-pilot/
+|   │
+|   ├── app.py
+|   ├── agent.py
+|   ├── metrics.py
+|   |
+|   ├── requirements.txt
+|   |
+|   ├── sales.csv
+|   ├── sales_clean.csv
+|   │
+|   ├── .env.example
+|   └── .gitignore
 │
 └── README.md
 ```
