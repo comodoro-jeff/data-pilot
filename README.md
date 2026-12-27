@@ -169,13 +169,14 @@ data-pilot/
 ├── app.py
 ├── agent.py
 ├── metrics.py
-│
+|
+├── requirements.txt
+|
 ├── sales.csv
 ├── sales_clean.csv
 │
 ├── .env.example
 ├── .gitignore
-├── requirements.txt
 │
 └── README.md
 ```
@@ -185,11 +186,11 @@ data-pilot/
 | `app.py` | Interface Streamlit, dashboard e chat |
 | `agent.py` | Integração com OpenRouter e gerenciamento do agente |
 | `metrics.py` | Implementação das funções de cálculo dos indicadores |
+| `requirements.txt` | Dependências necessárias para executar o projeto |
 | `sales.csv` | Base de dados original |
 | `sales_clean.csv` | Base de dados após o tratamento |
 | `.env.example` | Modelo de configuração das variáveis de ambiente |
 | `.gitignore` | Arquivos e diretórios ignorados pelo Git |
-| `requirements.txt` | Dependências necessárias para executar o projeto |
 
 ## Instalação e Execução
 
